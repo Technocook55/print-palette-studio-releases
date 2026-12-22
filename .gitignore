@@ -1,0 +1,5 @@
+release-assets/
+*.zip
+*.sha256
+Thumbs.db
+Desktop.ini

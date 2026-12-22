@@ -1,0 +1,15 @@
+PRINT PALETTE STUDIO 1.17 FOR WINDOWS
+Third-party notices
+
+The official Windows ZIP contains CPython, NumPy, Pillow, PyInstaller, Tcl/Tk,
+OpenSSL, and supporting native libraries. Each component remains subject to its
+own license. Complete license texts are included under the package's
+`Third-party licenses` directory and in installed distribution metadata.
+
+The application uses the system-installed Microsoft Visual C++ v14 Runtime and
+Universal C Runtime. The official ZIP does not redistribute Microsoft's
+separate runtime installer.
+
+Some earlier repository source and inherited Primed3D work was distributed
+under Apache License 2.0. Those existing grants remain in effect for the
+versions and materials they cover.

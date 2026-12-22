@@ -1,0 +1,9 @@
+Print Palette Studio
+Copyright © 2026 Technocook55
+
+Print Palette Studio 1.17 is distributed under the terms in LICENSE.txt.
+Third-party components retain their respective copyrights and licenses. The
+official Windows ZIP includes the applicable notices and license texts.
+
+Earlier source published under Apache License 2.0 remains available under the
+rights granted for those earlier versions.

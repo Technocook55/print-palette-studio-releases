@@ -1,0 +1,70 @@
+PRINT PALETTE STUDIO
+Free Use and No-Resale License
+
+Copyright © 2026 Technocook55. All rights reserved except as expressly granted
+below.
+
+1. Covered application
+
+These terms apply to the original Print Palette Studio 1.17 application code,
+executable, documentation, branding, and package materials owned by the
+Licensor. They apply only to the extent the Licensor has the right to license
+those materials. Third-party works remain under their own licenses. Rights
+previously granted under Apache License 2.0 or another license remain in effect
+for the versions and materials covered by those grants.
+
+2. Free use
+
+The Licensor grants you a nonexclusive, nontransferable license to download,
+install, and run the Covered Application without charge for lawful personal,
+educational, nonprofit, or commercial purposes.
+
+You may use the Covered Application to provide paid design or printing services
+and to create and sell models, design files, or physical prints. This license
+does not grant rights in any third-party model, artwork, logo, trademark, or
+other material you provide to the application.
+
+3. Free redistribution of official packages
+
+You may redistribute an unmodified official Windows package without charge if
+you keep the complete package, this license, copyright notices, and all
+third-party notices intact. You may also share the official download link.
+
+4. No sale of the Covered Application
+
+You may not charge for a copy, download, installation, access, rental, or use of
+the Covered Application. You may not make payment, a paid subscription, a
+purchase, or a required donation a condition of obtaining it. You may not
+include it in a paid bundle or sell a product or service whose principal value
+is access to the Covered Application.
+
+Voluntary donations are permitted when access to the Covered Application
+remains free. Charges for independent design, printing, training, or support
+services are permitted when the Covered Application itself remains freely
+available and is not the principal item sold.
+
+5. Modifications and branding
+
+This license does not grant permission to distribute modified versions of the
+Covered Application. It grants no right to use the Print Palette Studio name,
+logo, or other branding for a modified product or in a way that suggests
+endorsement by the Licensor.
+
+6. Commercial redistribution license
+
+The Licensor may grant separate written permission to sell or commercially
+redistribute the Covered Application. No such permission exists unless it is in
+a written agreement signed or otherwise expressly approved by the Licensor.
+
+7. Termination and cure
+
+If you violate these terms, your rights under this license terminate. For a
+first violation, your rights will be reinstated if you stop the violation and
+correct its effects within 30 days after receiving written notice. Repeated or
+willful violations terminate immediately.
+
+8. Disclaimer
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COVERED APPLICATION IS PROVIDED
+"AS IS" WITHOUT WARRANTY OF ANY KIND. THE LICENSOR IS NOT LIABLE FOR INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM ITS USE.

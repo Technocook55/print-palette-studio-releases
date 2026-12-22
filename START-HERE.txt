@@ -1,0 +1,50 @@
+Print Palette Studio 1.17 | Windows quick start
+
+Windows prerequisite
+  This build uses Microsoft's installed Visual C++ v14 Redistributable (x64).
+  If Windows reports a missing runtime DLL, install the current supported x64
+  redistributable from Microsoft and reopen Print Palette Studio:
+  https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+1. Extract the entire ZIP and open Print Palette Studio.exe. Keep the
+   _internal folder beside the executable. Python is included in the build.
+2. Select Open 3MF model and load a single mesh in millimeters with a flat
+   top or bottom. Use Flip model over to switch the artwork face.
+3. Choose an image or logo and enter a Design name. That name becomes the
+   filename. Use the placement sliders for big moves and the minus and plus
+   buttons for 0.1 percentage-point adjustments.
+4. Choose 3MF logo for solid colors or 3MF photo (dither) for photo shading.
+   In photo mode, Use solid filament where colors match keeps close matches
+   clean and dithers the rest. Switch it off to compare with full dithering.
+   Enable it on an older saved design to try the new rendering. Select your
+   nozzle and use Filament dots in the Preview menu to compare.
+5. In Filament setup, click Add Filament and enter the manufacturer, material,
+   color name, and a hex value, or click Pick color. Mark the spools you own.
+   Click Manufacturer or Material to sort. Set Print material to PETG for
+   an all-PETG job and save. Choose Use Image Colors to match your artwork
+   from the owned inventory for that material.
+6. Choose Create sliceable 3MF. In Bambu Studio, match the Project Filaments
+   to the swatches in the exported .slots.txt guide and select the printer
+   profile for your installed nozzle. Slice and inspect the top layer in
+   Filament view. Verify the physical AMS bay mapping before sending the job.
+
+If the design's spools are already in different bays, open Filament setup
+and click Match saved bays. To enter the bay order by hand, change the bay
+dropdowns and click Apply bay order to design. The image palette and backing
+stay the same. Export a fresh 3MF and use its new slot guide. Select the
+matching filament profiles, such as PETG, in Bambu Studio.
+
+Choose Save Design to keep the current tab in a .ppsdesign file. It contains
+copies of the 3MF model and artwork, plus the placement, model face, output
+settings, and design palette. Open Design restores it in a tab. Keep the
+.ppsdesign for editing and export a 3MF when you are ready to slice.
+
+Use Full-color face if you need a PNG, artwork SVG, and cut-outline SVG for a
+separately applied face. The .preview.png accompanying a 3MF is an estimate.
+
+Keep previous Windows builds in separate folders when trying an update.
+Print Palette Studio reads existing Game Board Studio filament settings when
+its own settings file is absent. New saves use the Print Palette Studio file.
+See COPYRIGHT.txt for authorship and licensing information.
+See LICENSE-PRINT-PALETTE-STUDIO.txt and THIRD-PARTY-NOTICES.txt for the
+terms and bundled library notices.
