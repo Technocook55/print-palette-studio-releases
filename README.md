@@ -6,17 +6,15 @@ for slicing in Bambu Studio.
 
 ## Download
 
-Download `Print-Palette-Studio-1.17-Windows-x64.zip` from this repository's
-**Releases** page. Extract the complete folder and keep `_internal` beside
-`Print Palette Studio.exe`.
+**[Download Print Palette Studio 1.30.1 for Windows (64-bit)](https://github.com/Technocook55/print-palette-studio-releases/releases/download/v1.30.1/Print-Palette-Studio-1.30.1-Windows-x64.zip)** · [Release notes](https://github.com/Technocook55/print-palette-studio-releases/releases/latest)
 
-Current version: **1.17**
+Extract the entire ZIP and open **Print Palette Studio.exe**. Keep the _internal folder beside it. The executable is unsigned.
 
-SHA-256:
+**Try a box** contains a sample 3MF with two parts and a PNG. Choose **2. Lid** and **Bottom** to decorate the outside. Blue highlights the selected panel. [See the steps](START-HERE.txt).
 
-```text
-760E9A0DC2442B385F553D5D7424A585E6DE2246EF7597B73F522FA30180BADA
-```
+Current version: **1.30.1**
+
+SHA-256: `878474a5a98b37670699b65230ca6dfd003c664f3452b8d8d9e70046837f46d7`
 
 ## What you may do
 
@@ -40,7 +38,7 @@ terms.
 
 ## Source availability
 
-Print Palette Studio 1.17 is distributed as a compiled application. Its current
+Print Palette Studio 1.30.1 is distributed as a compiled application. Its current
 proprietary source is not published in this repository. Third-party components
 remain under their respective licenses, which are included in the Windows ZIP.
 

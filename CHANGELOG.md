@@ -1,3 +1,7 @@
+# 1.30.1
+
+Added part thumbnails, six artwork sides, flat surface selection, New design, and solid shaft mark repair. Includes a box and lid practice project.
+
 # Changelog
 
 ## 1.17 - 2026-12-15
